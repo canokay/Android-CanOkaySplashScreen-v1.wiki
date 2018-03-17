@@ -1,3 +1,4 @@
+# Splash Screen Oluşturma
 1.  750 x 1280 Boyutunda Splash Screen ekranı tasarlayın ve http://apetools.webprofusion.com/tools/imagegorilla generate edin.
 2. İnen dosyada Android\res dizilimine gelin.
 3. Android Projemizde app\src\main\res dizilimine gidin.
