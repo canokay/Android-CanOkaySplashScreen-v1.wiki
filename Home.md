@@ -13,6 +13,7 @@
  dosyalarını kopyalayın.
 
 4. Kendi projemize yapıştırın.
+
 5. Android Studio açın res> drawable> screen.png (6) gelmiş olur.
 res> drawable> New> Drawable resource file> File name: splash olan drawable içinde splash.xml dosyasını oluşturun.
 ## splash.xml
@@ -25,6 +26,7 @@ res> drawable> New> Drawable resource file> File name: splash olan drawable içi
 </selector>
 ```
 yazın.
+
 6. res> values> styles.xml açın aşağıdaki style kodunu ekleyin.
 ## styles.xml
 ``` xml
@@ -32,6 +34,7 @@ yazın.
         <item name="android:windowBackground">@drawable/splash</item>
     </style>
 ```
+
 7. manifests> AndroidManifest.xml Dosyasına gidin.
 ## AndroidManifest.xml
 ``` xml
@@ -54,6 +57,7 @@ Yukarıdaki `<activity android:name=".MainActivity">` kodunu `<activity android:
             </intent-filter>
 </activity>
 ```
+
 8. Tema ekleme
  <activity> bloğuna ` android:theme="@style/SplahTheme"` ekleyin.
 ## Tema Eklenen AndroidManifest.xml
@@ -66,6 +70,7 @@ Yukarıdaki `<activity android:name=".MainActivity">` kodunu `<activity android:
             </intent-filter>
 </activity>
 ```
+
 9. SplashActivity.Java Oluşturun. Intent ile MainActivity gönderin.
 
 ## SplashActivity.Java
