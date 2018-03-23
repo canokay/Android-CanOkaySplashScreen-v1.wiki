@@ -15,6 +15,7 @@
 4. Kendi projemize yapıştırın.
 
 5. Android Studio açın res> drawable> screen.png (6) gelmiş olur.
+
 res> drawable> New> Drawable resource file> File name: splash olan drawable içinde splash.xml dosyasını oluşturun.
 ## splash.xml
 ``` xml
